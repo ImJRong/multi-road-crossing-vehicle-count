@@ -1,5 +1,7 @@
 # 多路口车流量统计 · Python 原型与模型转换
 
+[![CI](https://github.com/ImJRong/multi-road-crossing-vehicle-count/actions/workflows/ci.yml/badge.svg)](https://github.com/ImJRong/multi-road-crossing-vehicle-count/actions/workflows/ci.yml)
+
 YOLOv8n 单车类检测 + ByteTrack 跟踪 + 穿线计数的 Python 实现，用于算法验证、参数标定、训练数据准备，以及 ONNX → RKNN INT8 的模型改造与转换。
 
 板端部署、网页监控与量化精度问题在 [multi-road-crossing-vehicle-count-cpp](https://github.com/ImJRong/multi-road-crossing-vehicle-count-cpp) 中实现。两个仓库共用 `configs/*.json` 与模型文件。
@@ -98,6 +100,8 @@ pip install -r requirements.txt
 ## 模型
 
 单类检测（`vehicle`），基于 UA-DETRAC 的 7633 张图像微调，指标 P 0.88 / R 0.818 / mAP50 0.908。
+
+![训练过程曲线](models/results.png)
 
 板端使用 INT8 量化模型。量化前需改造检测头，流程与验证方法见 [docs/模型转换.md](docs/模型转换.md)。
 
