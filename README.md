@@ -5,6 +5,8 @@
 ![RKNN Toolkit2](https://img.shields.io/badge/RKNN%20Toolkit2-1.6.0-005CED)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+*Python reference implementation: YOLOv8n + ByteTrack vehicle counting, plus the ONNX to RKNN INT8 conversion pipeline.*
+
 YOLOv8n 单车类检测 + ByteTrack 跟踪 + 穿线计数的 Python 实现，用于算法验证、参数标定、训练数据准备，以及 ONNX → RKNN INT8 的模型改造与转换。
 
 板端部署、网页监控与量化精度问题在 [multi-road-crossing-vehicle-count-cpp](https://github.com/ImJRong/multi-road-crossing-vehicle-count-cpp) 中实现。两个仓库共用 `configs/*.json` 与模型文件。
