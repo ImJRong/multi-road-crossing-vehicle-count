@@ -1,25 +1,31 @@
-# 视频和图片：数据太大，不进仓库，本地留着
+# 数据与视频：体积大，本地保留，不入库
 data/videos/
 data/samples/
 data/dataset/
 data/aicity/
+data/calib/
 
-# 模型权重：太大，需要时自己放
+# 训练权重
 models/*.pt
 
-# 跑出来的结果
+# 模型：仅保留随仓库分发的文件，实验中间产物不入库
+models/*
+!models/best_detrac.onnx
+!models/best_detrac.rknn
+!models/best_detrac_head2.onnx
+!models/best_detrac_int8.rknn
+
+# 运行产物
 outputs/
+output/
 
 # Python 缓存
 __pycache__/
 *.pyc
 
-# RKNN 模型：体积大，转换脚本在 tools/，需要时自己转
-models/*.rknn
-models/*.onnx
+# 编辑器
+.vscode/
+.idea/
 
-# 运行产物
-output/
-
-# 会话临时文件
+# 临时文件
 .tmp_*

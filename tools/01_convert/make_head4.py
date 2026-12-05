@@ -24,7 +24,7 @@ RKNN 在 2.5.0 上会把这两个不同量纲的东西塞进同一套量化参�
   2. 拼回：dists 经 C++ 同款换算后 == 原 boxes，最大差值必须 0
 
 用法：
-  D:\\Python3.12.4\\python.exe tools/01_convert/make_head4.py
+  python tools/01_convert/make_head4.py
 """
 import os
 

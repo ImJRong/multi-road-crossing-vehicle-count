@@ -1,17 +1,28 @@
 @echo off
 chcp 65001 >nul
-title Traffic Terminal
-call "D:\miniconda3\Scripts\activate.bat" D:\miniconda3
+title 多路口车流量统计
+cd /d "%~dp0"
+
+where conda >nul 2>nul
+if errorlevel 1 (
+    echo [错误] 未找到 conda，请先安装 Miniconda 并加入 PATH
+    pause
+    exit /b 1
+)
+
 call conda activate yolo
-cd /d D:\multi-road-crossing-vehicle-count
+if errorlevel 1 (
+    echo [错误] 未找到 conda 环境 yolo，按 README 的安装步骤创建
+    pause
+    exit /b 1
+)
+
 echo.
-echo  ==========================================
 echo   环境 [yolo] 已就绪
-echo   目录 D:\multi-road-crossing-vehicle-count
+echo   目录 %CD%
 echo.
-echo   跑脚本示例：
-echo     python src\01_detect_video.py
-echo  ==========================================
+echo   示例：
+echo     python src\04_count_lanes.py test3
 echo.
 
-
+cmd /k

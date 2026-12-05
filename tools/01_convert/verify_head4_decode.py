@@ -25,7 +25,7 @@
 anchor 范围为 0~80, 不是 0~640; stride 在最后一步才乘入.
 
 用法：
-  D:\\Python3.12.4\\python.exe tools/01_convert/verify_head4_decode.py
+  python tools/01_convert/verify_head4_decode.py
 """
 import os
 

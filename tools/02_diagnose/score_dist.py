@@ -19,9 +19,9 @@ conf >= 0.25 时低分那一堆永远是空的，ByteTrack 的第二阶段全程
   统计红框中的真车数量，可判断 conf 是否还有下调空间。
 
 用法（在项目根目录）：
-  D:\\miniconda3\\envs\\yolo\\python.exe tools/02_diagnose/score_dist.py
-  D:\\miniconda3\\envs\\yolo\\python.exe tools/02_diagnose/score_dist.py --videos test1 test3
-  D:\\miniconda3\\envs\\yolo\\python.exe tools/02_diagnose/score_dist.py --stride 5 --no-figs
+  python tools/02_diagnose/score_dist.py
+  python tools/02_diagnose/score_dist.py --videos test1 test3
+  python tools/02_diagnose/score_dist.py --stride 5 --no-figs
 
 输出：
   output/score_dist_<视频>.png       分数直方图（每个视频一张）
